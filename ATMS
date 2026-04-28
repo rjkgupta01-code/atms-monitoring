@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATMS Device Monitoring</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #0f172a;
+            color: white;
+        }
+        h1 {
+            text-align: center;
+        }
+        table {
+            width: 95%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 10px;
+            border: 1px solid #334155;
+            text-align: center;
+        }
+        th {
+            background: #1e293b;
+        }
+        .up {
+            color: #22c55e;
+            font-weight: bold;
+        }
+        .down {
+            color: #ef4444;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🚦 ATMS Device Monitoring Dashboard</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>Sr No</th>
+            <th>Chainage</th>
+            <th>Device</th>
+            <th>IP</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<script>
+async function loadStatus() {
+    let res = await fetch("http://localhost:3000/status");
+    let data = await res.json();
+
+    let html = "";
+
+    data.forEach((d, i) => {
+        html += `
+        <tr>
+            <td>${i+1}</td>
+            <td>${d.name}</td>
+            <td>${d.name.split(" ")[1]}</td>
+            <td>${d.ip}</td>
+            <td class="${d.status === 'UP' ? 'up' : 'down'}">
+                ${d.status}
+            </td>
+        </tr>`;
+    });
+
+    document.getElementById("tableBody").innerHTML = html;
+}
+
+// Auto refresh every 10 sec
+setInterval(loadStatus, 10000);
+loadStatus();
+</script>
+
+</body>
+</html>
