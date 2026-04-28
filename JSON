@@ -1,0 +1,56 @@
+[
+  { "id": 1, "chainage": "100+600", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 2, "chainage": "100+850", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 3, "chainage": "103+100", "device": "Full VMS+Solar Panel+RSU", "direction": "RHS", "ip": "0.0.0.0" },
+  { "id": 4, "chainage": "105+000", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 5, "chainage": "109+000", "device": "VSDS+Solar Panel+RSU", "direction": "LHS AND RHS", "ip": "0.0.0.0" },
+
+  { "id": 6, "chainage": "111+000", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 7, "chainage": "114+500", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 8, "chainage": "116+570", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 9, "chainage": "120+250", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 10, "chainage": "121+050", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+
+  { "id": 11, "chainage": "126+600", "device": "VSDS+Solar Panel+RSU", "direction": "LHS AND RHS", "ip": "0.0.0.0" },
+  { "id": 12, "chainage": "133+200", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 13, "chainage": "136+400", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 14, "chainage": "138+000", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 15, "chainage": "141+000", "device": "Full VMS+Solar Panel+RSU", "direction": "LHS", "ip": "0.0.0.0" },
+
+  { "id": 16, "chainage": "144+000", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 17, "chainage": "145+000", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 18, "chainage": "146+000", "device": "Full VMS+Solar Panel+RSU", "direction": "RHS", "ip": "0.0.0.0" },
+  { "id": 19, "chainage": "149+750", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 20, "chainage": "150+100", "device": "VSDS+Solar Panel+RSU", "direction": "LHS AND RHS", "ip": "0.0.0.0" },
+
+  { "id": 21, "chainage": "154+800", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 22, "chainage": "156+350", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 23, "chainage": "161+350", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 24, "chainage": "161+500", "device": "VSDS+Solar Panel+RSU", "direction": "LHS AND RHS", "ip": "0.0.0.0" },
+  { "id": 25, "chainage": "164+500", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+
+  { "id": 26, "chainage": "166+950", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 27, "chainage": "167+900", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 28, "chainage": "173+000", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 29, "chainage": "175+900", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 30, "chainage": "177+450", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+
+  { "id": 31, "chainage": "180+600", "device": "VSDS+Solar Panel+RSU", "direction": "LHS AND RHS", "ip": "0.0.0.0" },
+  { "id": 32, "chainage": "181+550", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 33, "chainage": "185+060", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 34, "chainage": "189+500", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 35, "chainage": "191+750", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+
+  { "id": 36, "chainage": "191+300", "device": "Full VMS+Solar Panel+RSU", "direction": "LHS", "ip": "0.0.0.0" },
+  { "id": 37, "chainage": "193+150", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 38, "chainage": "194+940", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 39, "chainage": "198+000", "device": "VSDS+Solar Panel+RSU", "direction": "LHS AND RHS", "ip": "0.0.0.0" },
+  { "id": 40, "chainage": "200+940", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+
+  { "id": 41, "chainage": "206+950", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 42, "chainage": "207+500", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 43, "chainage": "212+900", "device": "VIDS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" },
+  { "id": 44, "chainage": "213+200", "device": "VSDS+Solar Panel+RSU", "direction": "LHS AND RHS", "ip": "0.0.0.0" },
+  { "id": 45, "chainage": "214+000", "device": "TMCS+Solar Panel+RSU", "direction": "Median", "ip": "0.0.0.0" }
+
+]
