@@ -1,0 +1,32 @@
+const express = require("express");
+const ping = require("ping");
+const cors = require("cors");
+
+const app = express();
+app.use(cors());
+app.use(express.json());
+
+// Sample device list (you can expand all 140 devices)
+const devices = [
+  { id: 1, name: "100+600 TMCS", ip: "192.168.1.1" },
+  { id: 2, name: "100+850 VIDS", ip: "192.168.1.2" },
+  { id: 3, name: "103+100 VMS", ip: "192.168.1.3" },
+  { id: 4, name: "105+000 TMCS", ip: "192.168.1.4" },
+];
+
+// API to check status
+app.get("/status", async (req, res) => {
+  let results = [];
+
+  for (let device of devices) {
+    let status = await ping.promise.probe(device.ip);
+    results.push({
+      ...device,
+      status: status.alive ? "UP" : "DOWN",
+    });
+  }
+
+  res.json(results);
+});
+
+app.listen(3000, () => console.log("Server running on port 3000"));
